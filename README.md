@@ -1,4 +1,4 @@
-# px-w3u2-safe-reboot
+# Denpa-Jetson-Nano-px-w3u2-safe-reboot
 
 Jetson Nano に PLEX PX-W3U2 をつないだ環境で、再起動（`reboot`）の
 あとチューナーが incomplete になり使えなくなる問題への、対策手順と
